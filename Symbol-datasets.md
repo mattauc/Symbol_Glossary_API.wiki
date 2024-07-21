@@ -1,4 +1,4 @@
-https://datasetsearch.research.google.com/search?query=Handwritten%20math%20symbols%20dataset&docid=L2cvMTF0X3luejU5Zw%3D%3D
+https://www.kaggle.com/datasets/cesarfawcett/mathsymbolsdataset
 
 https://universe.roboflow.com/dataforyolo/mathsymbols/dataset/1
 
